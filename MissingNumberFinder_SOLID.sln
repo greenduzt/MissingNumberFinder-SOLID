@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MissingNumberFinder_SOLID", "MissingNumberFinder_SOLID.csproj", "{AEFCA4C0-3549-49A4-A71B-84D4C0D540C4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AEFCA4C0-3549-49A4-A71B-84D4C0D540C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEFCA4C0-3549-49A4-A71B-84D4C0D540C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEFCA4C0-3549-49A4-A71B-84D4C0D540C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEFCA4C0-3549-49A4-A71B-84D4C0D540C4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {96F4F024-AFB2-4925-A6B0-A4BFB47663F4}
+	EndGlobalSection
+EndGlobal
